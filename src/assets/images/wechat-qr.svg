@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480">
+  <rect width="480" height="480" rx="40" ry="40" fill="#ffffff" />
+  <rect x="40" y="40" width="120" height="120" rx="20" fill="#111" />
+  <rect x="80" y="80" width="40" height="40" fill="#fff" />
+  <rect x="320" y="40" width="120" height="120" rx="20" fill="#111" />
+  <rect x="360" y="80" width="40" height="40" fill="#fff" />
+  <rect x="40" y="320" width="120" height="120" rx="20" fill="#111" />
+  <rect x="80" y="360" width="40" height="40" fill="#fff" />
+  <rect x="200" y="200" width="40" height="40" fill="#111" />
+  <rect x="260" y="200" width="40" height="40" fill="#111" />
+  <rect x="200" y="260" width="40" height="40" fill="#111" />
+  <rect x="260" y="260" width="40" height="40" fill="#111" />
+  <rect x="120" y="120" width="40" height="40" fill="#111" />
+  <rect x="160" y="120" width="40" height="40" fill="#111" />
+  <rect x="120" y="160" width="40" height="40" fill="#111" />
+  <rect x="160" y="160" width="40" height="40" fill="#111" />
+  <rect x="300" y="120" width="40" height="40" fill="#111" />
+  <rect x="340" y="120" width="40" height="40" fill="#111" />
+  <rect x="300" y="160" width="40" height="40" fill="#111" />
+  <rect x="340" y="160" width="40" height="40" fill="#111" />
+  <rect x="120" y="300" width="40" height="40" fill="#111" />
+  <rect x="160" y="300" width="40" height="40" fill="#111" />
+  <rect x="120" y="340" width="40" height="40" fill="#111" />
+  <rect x="160" y="340" width="40" height="40" fill="#111" />
+  <rect x="360" y="240" width="40" height="40" fill="#111" />
+  <rect x="40" y="240" width="40" height="40" fill="#111" />
+  <rect x="80" y="240" width="40" height="40" fill="#111" />
+  <rect x="240" y="360" width="40" height="40" fill="#111" />
+  <rect x="280" y="320" width="40" height="40" fill="#111" />
+  <rect x="320" y="280" width="40" height="40" fill="#111" />
+</svg>
